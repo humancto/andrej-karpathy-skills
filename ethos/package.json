@@ -1,0 +1,35 @@
+{
+  "name": "ethos",
+  "version": "0.1.0",
+  "description": "Behavioral principles for coding agents — one source of truth, every agent configured.",
+  "bin": {
+    "ethos": "bin/ethos.mjs"
+  },
+  "scripts": {
+    "sync": "node scripts/sync.mjs",
+    "check": "node scripts/sync.mjs --check",
+    "test": "node --test tests/*.test.mjs"
+  },
+  "files": [
+    "bin/",
+    "scripts/",
+    "principles.md",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "agents",
+    "claude",
+    "codex",
+    "cursor",
+    "copilot",
+    "gemini",
+    "coding-agent",
+    "rules",
+    "guidelines"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "MIT"
+}
